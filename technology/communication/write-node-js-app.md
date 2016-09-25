@@ -38,6 +38,3 @@ btSerial.inquire();
 
 * [npm module wav-decoder](https://www.npmjs.com/package/wav-decoder)
 * [npm module wav-encoder](https://www.npmjs.com/package/wav-encoder)
-
-
-[:paperclip: code](https://gitlab.cm.htw-berlin.de/studentenprojekte/mp-interactive-sound-environment/tree/js-engine-test/code/engine-test/server-bluetooth-3dAudio)
