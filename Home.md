@@ -12,7 +12,7 @@
 
 ### Technology
 * :round_pushpin: [Location tracking](location-tracking)
-* :raised_hand: [Body tracking](body-tracking)
+* :raised_hand: Body tracking
     * [Gesture recognition](gesture-recognition)
     * [head position tracking](head-position-tracking)
 * :arrows_counterclockwise: [Communication](communication)
