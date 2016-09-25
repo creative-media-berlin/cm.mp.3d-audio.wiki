@@ -2,7 +2,6 @@
 
 * [With Web Technology](#with-web-technology)
     * [In Browser](#in-browser)
-         * [:paperclip: With pure Audio Web API](https://gitlab.cm.htw-berlin.de/studentenprojekte/mp-interactive-sound-environment/wikis/technology/sound/Web-Audio-API/3d-Sound-with-Web-Audio-API)
          * [With 3D Web Engines](#with-3d-web-engines)
          * [With pure Web Audio API support](#with-pure-web-audio-api-support)
     * [Server side](#server-side)
@@ -24,7 +23,7 @@
     * [three.js](http://threejs.org/)
     * [playcanvas](https://playcanvas.com/)
           * only for speaker
-          * [test code](https://gitlab.cm.htw-berlin.de/studentenprojekte/mp-interactive-sound-environment/tree/js-engine-test/code/engine-test/3d-audio-minitest)
+          * [test code](3d-audio-minitest)
     * [Babylon.js](http://doc.babylonjs.com/classes/2.1/Sound)
          * also supports **HRTF** for headphone
          * HRFT supporting Libraries (npm modules):
