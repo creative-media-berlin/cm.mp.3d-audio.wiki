@@ -1,11 +1,3 @@
-# [Cooperation rules and restriction!!!](Organisatorisches)
-* [Meetings, contact information,..](Organisatorisches)
-* [Project submission](project-submission)
-* [!! New wiki rules](wiki-rules)
-* [How we work with git](git-workflow)
-
----
-
 ### Projects
 * :page_with_curl: [Related Works](related-work)
 * :paperclip: [Our Projects](our-projects)
