@@ -16,6 +16,6 @@ This API also allows 3d audio positioning using the `AudioListener` object and c
 * [Getting started](http://creativejs.com/resources/web-audio-api-getting-started/) (external link)
 * [Tutorial 1](http://mmckegg.github.io/web-audio-school/) (external link)
       * [Subtractive Synthesis](web-audio-api-tutorial-1) (external link)
-* [Synthesizing sound](sound/web-audio-api/sound-synthesis)
+* [Synthesizing sound](sound-synthesis)
 * [Samples](http://webaudioapi.com/samples/) (external link)
-* [3D Sound with Web Audio API](sound/Web-Audio-API/3d-Sound-with-Web-Audio-API) 
+* [3D Sound with Web Audio API](3d-Sound-with-Web-Audio-API) 
