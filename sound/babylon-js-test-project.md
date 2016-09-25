@@ -8,7 +8,7 @@
     - [x] calculate position relativ to lister (center of screen)
     - [x] set position of sound with Babylon JS engine
     
-> :paperclip: [Code: branch:bluetooth-3d-audio-dev mp-interactive-sound-environment/code/engine-test/3d-sound-positioning](https://gitlab.cm.htw-berlin.de/studentenprojekte/mp-interactive-sound-environment/tree/bluetooth-3d-audio-dev/code/engine-test/3d-sound-positioning)
+> :paperclip: [Code: branch:bluetooth-3d-audio-dev mp-interactive-sound-environment/code/engine-test/3d-sound-positioning](3d-sound-positioning)
 
 | Project name | Description | User interaction | Sound | Video link | Interactive? | OpenSource? | Multiplayer? | Technology | Plattform |
 |--------------|-------------|------------------|-------|------------|--------------|-------------|--------------|------------|-----------|
