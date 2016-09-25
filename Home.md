@@ -11,28 +11,20 @@
 * [Final Project Docu](docu)
 
 ### Technology
-* :round_pushpin: [Location tracking](technology/location-tracking)
-* :raised_hand: [Body tracking](technology/body-tracking)
-    * [Gesture recognition](technology/body-tracking/gesture-recognition)
-    * [head position tracking](technology/body-tracking/head-position-tracking)
-* :arrows_counterclockwise: [Communication](technology/communication)
-* :sound: [Sound](technology/sound)
-* [Javascript](technology/javascript)
+* :round_pushpin: [Location tracking](location-tracking)
+* :raised_hand: [Body tracking](body-tracking)
+    * [Gesture recognition](gesture-recognition)
+    * [head position tracking](head-position-tracking)
+* :arrows_counterclockwise: [Communication](communication)
+* :sound: [Sound](sound)
+* [Javascript](javascript)
 
 ### Sound
-* :wavy_dash: [Physics of Sound](sound/physics-of-sound)
-* :musical_keyboard: [Creation](sound/creation)
+* :wavy_dash: [Physics of Sound](physics-of-sound)
+* :musical_keyboard: [Creation](creation)
     * [Sample based](Samplebased)
     * [MIDI](MIDI)
-* :customs: [Manipulation](sound/manipulation)
+* :customs: [Manipulation](manipulation)
 
 
 ![Screen_Shot_2015-12-21_at_19.18.28](https://gitlab.cm.htw-berlin.de/studentenprojekte/mp-interactive-sound-environment/uploads/e8e32d0fecfb580b50b7d7806f4f64c0/Screen_Shot_2015-12-21_at_19.18.28.png)
-
-
----
-
-### [Others](Others)
-
----
-* [old](archiv)
