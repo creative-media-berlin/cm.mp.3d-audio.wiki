@@ -68,5 +68,3 @@ LeapFrame = {
   ]
 }
 ```
-
-[source](https://developer.leapmotion.com/getting-started/javascript)
