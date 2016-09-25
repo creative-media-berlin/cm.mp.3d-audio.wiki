@@ -1,3 +1,5 @@
+* [Final Project Docu](docu)
+
 ### Projects
 * :page_with_curl: [Related Works](related-work)
 * :paperclip: [Our Projects](our-projects)
@@ -7,8 +9,6 @@
     * [Position & View Direction Tracking](position-view-tracking)
 * :bulb: [Conception](conception)
     * [Concept: 3D Sound Environment](concept-v1)
-* [[Final Project Docu 2|docu]]
-* [Final Project Docu](docu)
 
 ### Technology
 * :round_pushpin: [Location tracking](location-tracking)
