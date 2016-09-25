@@ -135,7 +135,7 @@ sources: [[:page_with_curl:]](https://developer.bluetooth.org/TechnologyOverview
 
 ### On Linux
 
-* [A2DP profile implementation on Linux](a2dp-bluetooth-profile-implementation/on-linux)
+* [A2DP profile implementation on Linux](on-linux)
 * on the raspberry pi running Rasbian the A2DP protocol is implemented and accessible via commandline tools as alsa and pusleaudio
 
 Test project:
