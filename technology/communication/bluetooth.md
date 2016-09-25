@@ -138,9 +138,6 @@ sources: [[:page_with_curl:]](https://developer.bluetooth.org/TechnologyOverview
 * [A2DP profile implementation on Linux](on-linux)
 * on the raspberry pi running Rasbian the A2DP protocol is implemented and accessible via commandline tools as alsa and pusleaudio
 
-Test project:
-> :paperclip: Test project: [Audio streaming to Bluetooth headphone](audio-stream-to-headphones)
-
 ### On Mac OSX
 
 * alternative after the connecting of more than 2 devices did not work on Linux, we will try on Mac OSX
