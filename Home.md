@@ -1,6 +1,5 @@
-* [Final Project Docu](docu)
-
 [3D audio calculation](3d-audio-calulcation)
+[Playground calculation](playground-calculation)
 
 ### Projects
 * :page_with_curl: [Related Works](related-work)
