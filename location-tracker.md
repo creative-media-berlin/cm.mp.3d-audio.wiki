@@ -10,7 +10,7 @@ In our setup there are two KinectOne sensor, connected to one Laptop each, runni
 
 Here is a simplified version of the algorithm with is used to calculate the player position based on location data from Kinect1 and Kinect2:
 
-````
+````javascript
 var server = ws.createServer(function (conn) {
 		// When a kinect client sends data
 	conn.on("text", function (incomingString) {
